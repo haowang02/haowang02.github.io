@@ -26,6 +26,10 @@ Hi, this is Hao Wang (王浩). I'm a Ph.D. student at the College of Computer Sc
 Siheng Zhang, <u>Hao Wang</u>, Sibei Chen, Shangwei Guo, Tao Xiang    
 *International Conference on Learning Representations (ICLR)*, 2027
 
+- **BitTrace: Black-Box Multi-Bit Watermarking for Client Attribution of LLM Copies**    
+Hao Xia, Aoting Hu, Haoran Ou, <u>Hao Wang</u>, Xinwei Zhang    
+*International Conference on Data Security and Privacy Protection (DSPP)*, 2026
+
 - **On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression** [<i class="fas fa-fw fa-link"></i>](https://arxiv.org/abs/2601.21531) [<i class="fab fa-fw fa-github"></i>](https://github.com/XinweiZhang1998/CAGE)    
 Xinwei Zhang, Hangcheng Liu, Li Bai, <u>Hao Wang</u>, Qingqing Ye, Tianwei Zhang, Haibo Hu    
 *International Conference on Machine Learning (ICML)*, 2026
